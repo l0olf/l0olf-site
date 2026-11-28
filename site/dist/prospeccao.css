@@ -1,0 +1,126 @@
+.prospect-wrap {
+    width: min(1160px, 100%);
+    margin-inline: auto;
+}
+.hero.hero-intro.prospect-hero {
+    display: grid;
+    align-items: center;
+    height: auto;
+    min-height: min(780px, 100svh);
+    max-height: none;
+    padding: clamp(116px, 16vh, 175px) var(--gutter) clamp(62px, 12vh, 130px);
+}
+.prospect-hero::before {
+    background: linear-gradient(90deg, #160d12f7 0%, #160d12db 45%, #160d125d 100%),
+        linear-gradient(0deg, #160d12, transparent 24%);
+}
+.prospect-hero-content {
+    position: relative;
+    z-index: 2;
+}
+.prospect-label {
+    margin-block-end: 22px;
+    color: #ffcea9;
+    font-size: .89rem;
+    font-weight: 600;
+}
+.prospect-hero h1 {
+    display: block;
+    width: auto;
+    max-width: 880px;
+    margin: 0;
+    font: 600 clamp(3.75rem, 8vw, 8.25rem)/.89 Barlow, Impact, sans-serif;
+    letter-spacing: -.025em;
+}
+.prospect-hero h1 em {
+    display: block;
+    margin-block-start: .12em;
+    color: #ffd2ae;
+    font: italic 1.04em/.91 Instrument, Georgia, serif;
+    text-transform: none;
+}
+.prospect-description {
+    max-width: 43ch;
+    margin-block-start: 30px;
+    color: #f5dcd0;
+    font-size: clamp(1rem, 1.65vw, 1.2rem);
+}
+.prospect-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 14px 25px;
+    margin-block-start: 30px;
+}
+.prospect-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 13px;
+    min-height: 50px;
+    padding: 10px 18px;
+    border-radius: 9px;
+    background: #ffbd91;
+    color: #28141a;
+    font-weight: 700;
+}
+.prospect-button:hover { background: #ffdbbd; }
+.prospect-secondary {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: #fff0e2;
+    text-decoration: underline;
+    text-decoration-color: #ffc6a28c;
+    text-underline-offset: .28em;
+}
+.prospect-secondary:hover { text-decoration-color: currentColor; }
+.prospect-sectors {
+    padding: clamp(52px, 8vw, 105px) var(--gutter);
+    background: #160d12;
+    color: #fff0e2;
+}
+.prospect-sectors h2 {
+    margin-block-end: 28px;
+    font: 600 clamp(2.7rem, 6vw, 5.85rem)/.93 Barlow, Impact, sans-serif;
+    text-transform: none;
+}
+.prospect-sectors h2 em {
+    color: #ffd2ae;
+    font: italic 1.03em/1 Instrument, Georgia, serif;
+    text-transform: none;
+}
+.prospect-sectors-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+.prospect-sector {
+    padding: clamp(22px, 4vw, 40px);
+    border: 1px solid #f7c3aa38;
+    border-radius: 12px;
+    background: #25161c;
+}
+.prospect-sector h3 {
+    margin-block-end: 8px;
+    font: 600 clamp(1.55rem, 3vw, 2.25rem)/1.1 Barlow, Impact, sans-serif;
+    text-transform: none;
+}
+.prospect-sector p {
+    max-width: 46ch;
+    color: #e2c8bf;
+}
+@media (max-width: 700px) {
+    .hero.hero-intro.prospect-hero { min-height: min(690px, 100svh); }
+    .prospect-hero h1 { font-size: clamp(3.2rem, 11vw, 5.6rem); }
+    .prospect-description { margin-block-start: 23px; }
+    .prospect-actions { margin-block-start: 24px; }
+    .prospect-sectors-grid { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: no-preference) {
+    .prospect-hero h1 { animation: prospect-reveal .6s ease-out both; }
+}
+@keyframes prospect-reveal {
+    from { opacity: .65; filter: blur(7px); transform: translateY(8px); }
+    to { opacity: 1; filter: blur(0); transform: translateY(0); }
+}
