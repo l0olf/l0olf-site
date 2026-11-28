@@ -52,7 +52,7 @@ update('robots.txt', `User-agent: *\nAllow: /\n${origin ? `\nSitemap: ${origin}/
 
 // Only the approved public pages and their assets are included. Review material stays local.
 const files = ['index.html', 'privacidade/index.html', '404.html', '_headers', 'robots.txt',
-  'brand.css', 'ember.css', 'intro.css', 'style.css', 'brand.js', 'intro.js', 'intro-field.js',
+  'brand.css', 'ember.css', 'intro.css', 'prospeccao.css', 'style.css', 'brand.js', 'intro.js', 'intro-field.js',
   'vendor/lenis.min.js', 'vendor/LENIS-LICENSE.txt',
   'assets/brand/l0olf-principal.svg', 'assets/brand/l0olf-avatar.svg', 'assets/favicon.svg',
   ...fs.readdirSync(path.join(source, 'assets/fonts')).map(file => `assets/fonts/${file}`)];
