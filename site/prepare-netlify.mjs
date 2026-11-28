@@ -56,6 +56,10 @@ const files = ['index.html', 'privacidade/index.html', '404.html', '_headers', '
   'vendor/lenis.min.js', 'vendor/LENIS-LICENSE.txt',
   'assets/brand/l0olf-principal.svg', 'assets/brand/l0olf-avatar.svg', 'assets/favicon.svg',
   ...fs.readdirSync(path.join(source, 'assets/fonts')).map(file => `assets/fonts/${file}`)];
+files.push('portfolio.css', 'portfolio.js', 'assets/cases/zero.webp');
+for (const slug of ['lets', 'prato-gourmet', 'equilibrio']) {
+  files.push(`projetos/${slug}/index.html`, `assets/cases/${slug}.webp`);
+}
 if (hasSocialCover) files.push('assets/social-cover.png');
 if (origin) files.push('sitemap.xml');
 for (const file of files) {
